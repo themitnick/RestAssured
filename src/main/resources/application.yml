@@ -1,0 +1,30 @@
+server:
+  port: 8090
+  error:
+    include-binding-errors: always
+    include-message: always
+
+spring:
+    application:
+        name: demo-app
+
+    datasource:
+        url: jdbc:postgresql://localhost:5434/restassured
+        username: restassured
+        password: restassured
+        driver-class-name: org.postgresql.Driver
+
+    jpa:
+        hibernate:
+            ddl-auto: update
+        show-sql: true
+
+token:
+  secret: fgry463hf746hf573ydh475fhy5739hfgry463hf746hf573ydh475fhy5739hfgry463hf746hf573ydh475fhy5739
+  expiration-time: 3600000
+
+authorization:
+    token:
+        header:
+          name: Authorization
+          prefix: Bearer
